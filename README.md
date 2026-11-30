@@ -45,4 +45,4 @@ scripts/         curl demo
 ## Authors
 
 - Fernando Medina Curi: songs, Java client, curl script
-- _Partner name_: playlists, web page
+- Athul Gokuldas: playlists, web page
