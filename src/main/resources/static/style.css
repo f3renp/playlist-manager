@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #121212;
+    color: #ffffff;
+    margin: 0;
+    padding: 20px 40px;
+}
+
+h1 {
+    color: #1db954;
+}
+
+.container {
+    display: flex;
+    gap: 20px;
+}
+
+.panel {
+    flex: 1;
+    background: #1e1e1e;
+    border-radius: 8px;
+    padding: 20px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2a2a2a;
+    border-radius: 4px;
+    padding: 10px;
+    margin-bottom: 6px;
+}
+
+#playlist-list li {
+    cursor: pointer;
+}
+
+#playlist-list li:hover,
+#playlist-list li.selected {
+    background: #333333;
+    border-left: 4px solid #1db954;
+}
+
+input, select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    margin: 4px 0;
+    border: none;
+    border-radius: 4px;
+    background: #2a2a2a;
+    color: #ffffff;
+}
+
+button {
+    background: #1db954;
+    color: #000000;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    padding: 8px 16px;
+    margin-top: 6px;
+    cursor: pointer;
+}
+
+button.danger {
+    background: #e05555;
+    color: #ffffff;
+}
+
+.info {
+    color: #aaaaaa;
+}
+
+.error {
+    color: #ff6b6b;
+    min-height: 20px;
+}
+
+.hidden {
+    display: none;
+}
