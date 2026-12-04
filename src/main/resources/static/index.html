@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Playlist Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Playlist Manager</h1>
+
+    <!-- Error messages from the API appear here -->
+    <p id="error" class="error"></p>
+
+    <div class="container">
+        <!-- Left: all playlists + form to create a new one -->
+        <div class="panel">
+            <h2>Playlists</h2>
+            <ul id="playlist-list"></ul>
+
+            <h3>New playlist</h3>
+            <form id="create-form">
+                <input type="text" id="name" placeholder="Name">
+                <input type="text" id="description" placeholder="Description (optional)">
+                <button type="submit">Create</button>
+            </form>
+        </div>
+
+        <!-- Right: the selected playlist -->
+        <div class="panel">
+            <p id="empty-message">Click a playlist to see its songs.</p>
+
+            <div id="details" class="hidden">
+                <h2 id="details-name"></h2>
+                <p id="details-description" class="info"></p>
+                <p id="details-info" class="info"></p>
+
+                <ul id="song-list"></ul>
+
+                <select id="song-select"></select>
+                <button id="add-song-button">Add song</button>
+                <button id="delete-playlist-button" class="danger">Delete playlist</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
